@@ -33,6 +33,12 @@ Home, Studio, Architecture, Interiors, Projects (category filters), six individu
 
 ## Editorial redesign
 
+The landscape edition replaces the hero with an original golden-hour residence visualization and a dedicated three-line mobile composition. `src/app/upgrade.css` holds the current refinements; `src/components/cinematic-hero.tsx` owns the hero content. The local master asset is `public/images/forma-golden-residence-source.png`; its built-in image-generation prompt and provenance are in `public/images/ASSET-NOTES.txt`. Generated image assets represent illustrative concepts.
+
+The light pavilion now includes procedural stone textures, concrete slabs, glazed rooms, a reflecting pool, bronze sculpture and assembled/exploded states. It pauses rendering offscreen and in hidden tabs. Reduced-motion, unsupported WebGL, data-saving and low-memory touch devices keep a static scene; WebGL is loaded only on explicit activation. The static view is captured from this same original scene with `node scripts/capture-study.mjs`.
+
+Motion uses one GSAP matchMedia lifecycle, synchronized Lenis/ScrollTrigger updates and layered image/typography transforms. Touch devices use lower parallax distances. Runtime reduced-motion changes clean up animation and WebGL. Capture all ten requested viewport widths with `node scripts/responsive-review.mjs`; the contact sheet and full-page reviews are saved under ignored `test-results/responsive/`.
+
 The homepage is a new composition: dusk facade hero, asymmetric studio spread, cinematic statement, image-preview service rows, six-project portfolio, sculptural 3D installation, design principles, horizontal material gallery, process timeline and closing invitation. Shared navigation, typography, forms, project captions and footer styling are refined while all existing routes and content remain available.
 
 `src/app/redesign.css` defines the new visual system. `src/components/home-experience.tsx` contains the once-per-session entrance, service preview and keyboard/touch material gallery. No new dependencies were added. The 3D still is an original screenshot of the implemented scene; new reference photographs are recorded in the central image configuration.

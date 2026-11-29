@@ -7,6 +7,7 @@ export const site = {
 export const navigation = [['Home','/'],['Studio','/about/'],['Architecture','/architecture/'],['Interiors','/interiors/'],['Projects','/projects/'],['Contact','/contact/']];
 // Unsplash photographs are illustrative references, not photographs of commissioned work.
 export const images = {
+ cinematic: '/images/forma-golden-residence.jpg',
  sculptural: '/images/sculptural-home.jpg', material: '/images/material-study.jpg',
  hero: '/images/residence.jpg', studio: '/images/studio.jpg', interior: '/images/interior.jpg', villa: '/images/villa.jpg', courtyard: '/images/courtyard.jpg', kitchen: '/images/kitchen.jpg', bedroom: '/images/bedroom.jpg', detail: '/images/detail.jpg',
 };

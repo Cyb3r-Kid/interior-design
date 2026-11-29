@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { projects } from '@/config/projects';
-export function Photo({src,alt,className='',priority=false}:{src:string;alt:string;className?:string;priority?:boolean}) {return <div className={`photo ${className}`}><Image src={src} alt={alt} fill sizes={priority ? "(max-width: 700px) 1600px, 100vw" : "(max-width: 700px) 100vw, (max-width: 1200px) 70vw, 1600px"} priority={priority}/></div>}
+export function Photo({src,alt,className='',priority=false,sizes}:{src:string;alt:string;className?:string;priority?:boolean;sizes?:string}) {return <div className={`photo ${className}`}><Image src={src} alt={alt} fill sizes={sizes ?? (priority ? "(max-width: 700px) 1600px, 100vw" : "(max-width: 700px) 100vw, (max-width: 1200px) 70vw, 1600px")} priority={priority}/></div>}
 export function Button({href,children,light=false}:{href:string;children:React.ReactNode;light?:boolean}) {return <Link className={`button magnetic ${light?'light':''}`} href={href}>{children}<span className="button-mark" aria-hidden="true">＋</span></Link>}
 export function Label({children}:{children:React.ReactNode}) {return <p className="eyebrow">{children}</p>}
 export function ProjectCard({project,index=0}:{project:typeof projects[number];index?:number}) {return <Link href={`/projects/${project.slug}/`} className={`project-card project-${index%2}`}><Photo src={project.image} alt={`${project.name} — illustrative architectural reference`}/><div className="project-caption"><h3>{project.name}</h3><span>{project.category} / Concept</span></div><p>{project.subtitle}</p></Link>}

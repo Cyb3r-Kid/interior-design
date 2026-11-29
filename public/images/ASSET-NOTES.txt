@@ -1,0 +1,31 @@
+FORMA landscape edition
+
+forma-golden-residence-source.png is an original AI-generated architectural
+visualization created with the built-in image_gen tool for this project.
+forma-golden-residence.jpg and its WebP variants are optimized derivatives.
+This is an illustrative design concept, not a completed client project.
+
+Generation prompt:
+Use case: photorealistic-natural. Asset type: original luxury architectural
+website hero, wide landscape 16:9 composition, no typography. Create a
+breathtaking architectural editorial photograph of an original fictional
+low-slung contemporary residence on a Mediterranean hillside at golden hour.
+A spectacular cantilevered pale board-formed concrete roof, monumental
+travertine walls, expansive warm glowing glass rooms, bronze window framing,
+one ancient olive tree, wild grasses and a shallow reflecting pool. Refined
+inhabitable architecture, technically plausible with crisp horizontal geometry,
+realistic tactile natural materials, cinematic long sunset shadows, warm amber
+sunlight, muted cream stone and deep olive landscape. Composition: camera
+across the pool at a low eye level, full house shown in upper-middle and right
+two thirds of frame, roof visible against soft pale sky. Lower third is dark
+still reflective water and textured stone foreground, left third has darker
+landscaped shade suitable for ivory website headline overlay. Expansive breathing
+room around the architecture; no tight facade crop. Photographic, sophisticated,
+magazine cover quality, subtle atmospheric depth, natural imperfection. No people,
+no cars, no signs, no text, no logos, no watermarks. Do not reference any existing
+architect, company, actual building or brand.
+
+pavilion-study.jpg is a still rendering of the original React Three Fiber
+pavilion in src/components/scene.tsx. It supports reduced-motion, low-power
+and unsupported WebGL devices. Earlier photo sources remain documented in
+src/config/site.ts. These reference photos do not represent real commissions.
