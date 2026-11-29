@@ -1,0 +1,7 @@
+'use client';
+import { Canvas,useFrame } from '@react-three/fiber';
+import { OrbitControls,ContactShadows } from '@react-three/drei';
+import { useRef } from 'react';
+import type { Group } from 'three';
+function Building(){const ref=useRef<Group>(null);useFrame(({pointer})=>{if(ref.current)ref.current.rotation.y+=(pointer.x*.12-ref.current.rotation.y)*.025});return <group ref={ref}><mesh position={[0,-.2,0]} receiveShadow><boxGeometry args={[5,.25,3.8]}/><meshStandardMaterial color="#c8b9a5"/></mesh>{[[0,.8,-.8,4,1.8,.3],[-1.85,.8,.2,.3,1.8,2.3],[.5,1.8,.1,4.4,.25,3],[1.6,.6,.6,.7,1.4,1.5],[-.5,.1,.3,2,.3,1.6]].map((v,i)=><mesh key={i} castShadow receiveShadow position={[v[0],v[1],v[2]]}><boxGeometry args={[v[3],v[4],v[5]]}/><meshStandardMaterial color={i===3?'#92775c':'#e2d9c9'} roughness={.85}/></mesh>)}<mesh position={[-.3,.8,-.62]}><planeGeometry args={[2.7,1.4]}/><meshStandardMaterial color="#52605c" metalness={.5} roughness={.2}/></mesh></group>}
+export default function Scene(){return <Canvas className="scene-canvas" shadows dpr={[1,1.5]} camera={{position:[6,4,6],fov:40}} aria-label="Interactive 3D composition of concrete and stone architectural volumes"><color attach="background" args={['#d6cec0']}/><ambientLight intensity={1.5}/><directionalLight position={[3,7,4]} intensity={3} castShadow shadow-mapSize={[512,512]}/><Building/><ContactShadows position={[0,-.35,0]} opacity={.35} scale={12} blur={2.5} far={5} frames={1}/><OrbitControls enableZoom={false} enablePan={false} minPolarAngle={.5} maxPolarAngle={1.4}/></Canvas>}

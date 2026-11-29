@@ -1,0 +1,5 @@
+import { Metadata } from 'next';
+import { Label,Photo } from '@/components/ui';
+import EnquiryForm from '@/components/enquiry-form';
+export const metadata:Metadata={title:'Begin a Conversation',description:'Tell us about your vision using our configurable demonstration project enquiry form.',alternates:{canonical:'/contact/'}};
+export default function Contact(){return <section className="section contact-page"><div className="contact-intro"><Label>Every space starts with a conversation</Label><h1>Let’s make<br/>room for<br/><em>your vision.</em></h1><p>Whether you have a clear brief or the beginning of an idea, this is a good place to start.</p><Photo src="/images/detail.jpg" alt="A quiet corner filled with warm natural textures"/><p className="demo-note">A fictional studio demonstration.<br/>No real business contact details are represented.</p></div><div className="contact-form-wrap"><Label>Tell us what you’re imagining</Label><h2>A new <em>beginning.</em></h2><p>Share a few details about your space. Fields marked * are required.</p><EnquiryForm/></div></section>}
