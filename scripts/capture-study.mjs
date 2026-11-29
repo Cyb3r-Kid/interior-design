@@ -1,0 +1,2 @@
+import { chromium } from '@playwright/test';
+const browser=await chromium.launch({channel:'chrome'});const page=await browser.newPage({viewport:{width:1440,height:1000},deviceScaleFactor:1.5});await page.goto('http://localhost:3000');await page.locator('.study').scrollIntoViewIfNeeded();await page.getByRole('button',{name:'Explore the 3D study'}).click();await page.locator('canvas').waitFor();await page.waitForTimeout(1800);await page.locator('canvas').screenshot({path:'public/images/installation.jpg'});await browser.close();

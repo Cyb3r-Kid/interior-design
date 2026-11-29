@@ -3,6 +3,7 @@ import { Cormorant_Garamond, Manrope } from 'next/font/google';
 import { site } from '@/config/site';
 import { Navigation, Footer } from '@/components/navigation';
 import './globals.css';
+import './redesign.css';
 const serif=Cormorant_Garamond({subsets:['latin'],weight:['400','500','600'],style:['normal','italic'],variable:'--font-serif',display:'swap'});
 const sans=Manrope({subsets:['latin'],variable:'--font-sans',display:'swap'});
 export const metadata:Metadata={metadataBase:new URL(site.url),icons:{icon:"/icon.svg"},title:{default:`${site.name} — Architecture Beyond Ordinary`,template:`%s — ${site.name}`},description:site.description,openGraph:{title:site.name,description:site.description,images:['/images/residence.jpg'],type:'website'},robots:{index:true,follow:true}};
